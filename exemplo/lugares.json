@@ -1,0 +1,58 @@
+{
+  "places": [
+    {
+      "name": "Foz Serena",
+      "type": "mouth",
+      "river": "Verde",
+      "km": 0,
+      "lat": -22.1,
+      "lon": -43.2,
+      "elevation_m": 4
+    },
+    {
+      "name": "Porto Baixo",
+      "type": "station",
+      "river": "Verde",
+      "km": 38,
+      "lat": -22.28,
+      "lon": -43.44,
+      "elevation_m": 31
+    },
+    {
+      "name": "Bridge km 42",
+      "type": "bridge",
+      "river": "Verde",
+      "km": 42,
+      "lat": -22.31,
+      "lon": -43.49,
+      "elevation_m": 36
+    },
+    {
+      "name": "Cachoeira Alta",
+      "type": "waterfall",
+      "river": "Verde",
+      "km": 96,
+      "lat": -22.62,
+      "lon": -43.88,
+      "elevation_m": 412
+    },
+    {
+      "name": "Nascente do Verde",
+      "type": "source",
+      "river": "Verde",
+      "km": 128,
+      "lat": -22.84,
+      "lon": -44.12,
+      "elevation_m": 980
+    },
+    {
+      "name": "Encontro dos Rios",
+      "type": "confluence",
+      "river": "Azul",
+      "km": 64,
+      "lat": -22.45,
+      "lon": -43.3,
+      "elevation_m": 120
+    }
+  ]
+}
