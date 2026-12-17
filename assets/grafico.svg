@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="River elevation profile">
+<rect width="880" height="460" fill="#06180f"/>
+<text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#eafff2">ARA 1002 — Elevation profile (mouth to source)</text>
+<polyline points="70.0,388.8 289.7,380.5 312.8,379.0 440.0,353.3 625.0,263.9 810.0,90.0" fill="none" stroke="#a3e635" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="70.0" cy="388.8" r="8" fill="#2dd4bf" stroke="#ffffff" stroke-width="2"/>
+<text x="40.0" y="372.8" font-family="monospace" font-size="13" fill="#d9f99d">Foz Serena</text>
+<text x="52.0" y="428" font-family="monospace" font-size="13" fill="#99f6e4">0 km</text>
+<circle cx="289.7" cy="380.5" r="8" fill="#2dd4bf" stroke="#ffffff" stroke-width="2"/>
+<text x="259.7" y="364.5" font-family="monospace" font-size="13" fill="#d9f99d">Porto Baixo</text>
+<text x="271.7" y="428" font-family="monospace" font-size="13" fill="#99f6e4">38 km</text>
+<circle cx="312.8" cy="379.0" r="8" fill="#2dd4bf" stroke="#ffffff" stroke-width="2"/>
+<text x="282.8" y="363.0" font-family="monospace" font-size="13" fill="#d9f99d">Bridge km 42</text>
+<text x="294.8" y="428" font-family="monospace" font-size="13" fill="#99f6e4">42 km</text>
+<circle cx="440.0" cy="353.3" r="8" fill="#2dd4bf" stroke="#ffffff" stroke-width="2"/>
+<text x="410.0" y="337.3" font-family="monospace" font-size="13" fill="#d9f99d">Encontro dos Rios</text>
+<text x="422.0" y="428" font-family="monospace" font-size="13" fill="#99f6e4">64 km</text>
+<circle cx="625.0" cy="263.9" r="8" fill="#2dd4bf" stroke="#ffffff" stroke-width="2"/>
+<text x="595.0" y="247.9" font-family="monospace" font-size="13" fill="#d9f99d">Cachoeira Alta</text>
+<text x="607.0" y="428" font-family="monospace" font-size="13" fill="#99f6e4">96 km</text>
+<circle cx="810.0" cy="90.0" r="8" fill="#2dd4bf" stroke="#ffffff" stroke-width="2"/>
+<text x="780.0" y="74.0" font-family="monospace" font-size="13" fill="#d9f99d">Nascente do Verde</text>
+<text x="792.0" y="428" font-family="monospace" font-size="13" fill="#99f6e4">128 km</text>
+</svg>
